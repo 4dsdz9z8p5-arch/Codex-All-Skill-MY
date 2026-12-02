@@ -9,6 +9,10 @@ If this is not relevant, load [Remotion Best Practices](https://github.com/remot
 
 `MUST` marks requirements, `SHOULD` recommendations, `MAY` optional actions, and `CAN` capabilities. Apply them to the requested task.
 
+## Companion motion design guidance
+
+For motion planning, first read the project’s [Motion Design skill by LottieFiles](../../../motion-design/SKILL.md). Use its guidance for emotional intent, choreography, timing, easing, and staggering. For user requests that specify Remotion, apply this skill to implement and render the composition in Remotion.
+
 ## Preserve user changes
 
 Users may make edits in the code outside of the conversation.
