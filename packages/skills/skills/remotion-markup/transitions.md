@@ -27,7 +27,7 @@ bunx remotion add @remotion/transitions
 ## Transition example
 
 Use the connected `Chapter` scene from the
-[composition example](../remotion-interactivity/timeline-structure.md).
+[composition example](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-interactivity/timeline-structure.md).
 
 ```tsx title="TransitionVideo.tsx"
 import {TransitionSeries, linearTiming} from '@remotion/transitions';

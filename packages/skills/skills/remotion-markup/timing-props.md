@@ -5,7 +5,7 @@ Use this `fps` for seconds-to-frames expressions on the JSX node, rather than
 a fixed FPS constant.
 
 The following timing props are supported by built-in components (`<AbsoluteFill>`, `<Interactive.*>`, `<Img>`, `<AnimatedImage>`, `<CanvasImage>`, `<HtmlInCanvas>`, `<Solid>`, `<Sequence>`, `<Track>` from `remotion`, `<Video>` and `<Audio>` from `@remotion/media`, `<Gif>`, and more).
-Custom components made with `Interactive.create()` accept them too, see [Prefer interactive components with their own timelines](../remotion-interactivity/SKILL.md#prefer-interactive-components-with-their-own-timelines).
+Custom components made with `Interactive.create()` accept them too, see [Prefer interactive components with their own timelines](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-interactivity/SKILL.md#prefer-interactive-components-with-their-own-timelines).
 
 ### `from`
 

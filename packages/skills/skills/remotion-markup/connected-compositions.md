@@ -19,7 +19,7 @@ plain HTML.
    inline `defaultProps`. Registering an inner component or an inline wrapper
    does not connect the instance the user sees.
 
-Follow the [complete timeline example](../remotion-interactivity/timeline-structure.md)
+Follow the [complete timeline example](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-interactivity/timeline-structure.md)
 for the component definitions, parent, and registrations.
 
 Each independently editable instance still needs its own JSX node. Reuse a

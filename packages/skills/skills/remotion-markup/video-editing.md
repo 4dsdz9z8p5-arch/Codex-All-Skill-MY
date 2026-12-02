@@ -3,7 +3,7 @@
 Structure the timeline around the things the user edits together: a captioned
 shot, a set of cutaways, or an independently timed music segment. Write every
 independently editable clip as its own JSX node with inline names and props.
-Use the [timeline structure guide](../remotion-interactivity/timeline-structure.md)
+Use the [timeline structure guide](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-interactivity/timeline-structure.md)
 for choosing tracks, timing groups, and connected compositions.
 
 ## Choose the cut behavior
@@ -105,7 +105,7 @@ export const Interview = () => {
 Both cuts use one inline transcript, with timestamps relative to the original
 media file. Splitting a clip reuses the source component instead of duplicating
 its transcript, and the captions remain editable in Studio. See
-[displaying captions](../remotion-captions/display-captions.md#one-component-per-captioned-source)
+[displaying captions](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-captions/display-captions.md#one-component-per-captioned-source)
 for the caption component and setup.
 
 ## Place overlays at the scope they span
@@ -129,7 +129,7 @@ off a sound tail nor extends the visual to cover that tail.
 Music clips with gaps or adjacent boundaries can share one named track. They
 remain separately editable, including their source trims and volume envelopes:
 
-See the [complete timeline example](../remotion-interactivity/timeline-structure.md)
+See the [complete timeline example](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-interactivity/timeline-structure.md)
 for a music track alongside scene tracks.
 
 Check natural audio durations as well as explicit bounds before putting sounds

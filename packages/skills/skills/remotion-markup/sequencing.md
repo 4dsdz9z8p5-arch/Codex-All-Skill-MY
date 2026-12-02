@@ -22,7 +22,7 @@ Use `Track` for non-overlapping items with independent positions and
 duration changes. Keep the series' own sequence boundaries, including when a
 child already accepts timing props.
 
-Follow [editable timeline structure](../remotion-interactivity/timeline-structure.md)
+Follow [editable timeline structure](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-interactivity/timeline-structure.md)
 for grouping and examples. See [timing props](timing-props.md) for how `from`,
 `trimBefore`, duration, speed, and looping combine, and
 [editable video timelines](video-editing.md) for synchronized footage and captions.

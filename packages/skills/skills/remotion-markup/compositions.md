@@ -67,7 +67,7 @@ Use `defaultProps` for composition-wide values that should be visible and editab
 Keep data owned by a child editor on that child's JSX node. For example,
 captions that should remain editable in the Caption editor belong as an inline
 array on `<BasicCaptions>`, not in composition `defaultProps` or a component
-prop. See [Displaying captions](../remotion-captions/display-captions.md).
+prop. See [Displaying captions](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-captions/display-captions.md).
 
 For Studio editing, keep `defaultProps` as an inline object literal on `<Composition>` or `<Still>`.
 Keep values that should be written back directly in the object instead of deriving them from a loop variable.

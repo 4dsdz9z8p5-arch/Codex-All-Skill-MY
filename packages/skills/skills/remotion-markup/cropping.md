@@ -20,7 +20,7 @@ The following components support `crop*` props:
 Crop values are ratios between `0` and `1`.
 A value of `0` applies no crop on that edge.
 A value of `1` is a full crop.
-Keep [Interactivity Best Practices](../remotion-interactivity/SKILL.md) also for cropping, to keep it editable and keyframable.
+Keep [Interactivity Best Practices](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-interactivity/SKILL.md) also for cropping, to keep it editable and keyframable.
 
 ```tsx
 <CanvasImage

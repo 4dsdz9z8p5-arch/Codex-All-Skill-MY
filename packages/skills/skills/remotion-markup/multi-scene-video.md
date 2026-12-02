@@ -14,7 +14,7 @@ Choose the parent structure from the editing behavior:
   Add transitions when needed and account for their overlaps in the total
   composition duration.
 
-Follow [editable timeline structure](../remotion-interactivity/timeline-structure.md)
+Follow [editable timeline structure](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-interactivity/timeline-structure.md)
 for a complete scene, parent, and registration example. See
 [transitions](transitions.md) for transition timing and presentations, and
 [connected compositions](connected-compositions.md) for extraction and

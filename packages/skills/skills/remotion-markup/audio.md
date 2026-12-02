@@ -10,7 +10,7 @@ metadata:
 Use audio supplied by the user or generated with their chosen tools.
 Save local audio files in `public/` and reference them with `staticFile()`, or pass a remote URL to `<Audio>`.
 
-When scene timing follows the audio, measure each file with [getAudioDuration](../remotion-multimedia/get-audio-duration.md) and use [calculateMetadata](calculate-metadata.md) to set the composition duration.
+When scene timing follows the audio, measure each file with [getAudioDuration](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-multimedia/get-audio-duration.md) and use [calculateMetadata](calculate-metadata.md) to set the composition duration.
 Account for [transition overlaps](transitions.md#calculating-total-composition-duration) when calculating the total duration.
 
 ## Prerequisites

@@ -53,4 +53,4 @@ export const TextAnnotations: React.FC = () => {
 };
 ```
 
-Keep `progress` inline, hardcoded and use `interpolate` for maximum [Studio interactivity](../remotion-interactivity/SKILL.md).
+Keep `progress` inline, hardcoded and use `interpolate` for maximum [Studio interactivity](https://github.com/remotion-dev/remotion/blob/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-interactivity/SKILL.md).
