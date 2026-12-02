@@ -5,6 +5,10 @@ metadata:
   tags: sfx, sound, effect, audio
 ---
 
+## Project sound library
+
+Check the local [Wyzowl SFX Kit catalogue](../../../../assets/sfx-kit/catalogue.md) for CC0 sound effects. Its [placement guide](../../../../assets/sfx-kit/GUIDE.md) and [metadata](../../../../assets/sfx-kit/sounds.json) describe suitable moments, sync offsets, and levels. Copy the selected WAV files into the video's `public/` directory and reference them with `staticFile()`.
+
 To include a sound effect, use `<Audio>` from `@remotion/media`:
 
 ```tsx
