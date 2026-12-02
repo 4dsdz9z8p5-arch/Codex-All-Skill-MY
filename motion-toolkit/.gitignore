@@ -2,3 +2,6 @@ node_modules/
 .venv/
 media/
 out/
+
+__pycache__/
+*.pyc
