@@ -1,0 +1,437 @@
+[
+  {
+    "text": "I",
+    "start": 0.0,
+    "end": 0.22
+  },
+  {
+    "text": "am",
+    "start": 0.22,
+    "end": 0.32
+  },
+  {
+    "text": "training",
+    "start": 0.32,
+    "end": 0.64
+  },
+  {
+    "text": "Codex",
+    "start": 0.64,
+    "end": 1.2
+  },
+  {
+    "text": "to",
+    "start": 1.2,
+    "end": 1.34
+  },
+  {
+    "text": "turn",
+    "start": 1.34,
+    "end": 1.54
+  },
+  {
+    "text": "repetitive",
+    "start": 1.54,
+    "end": 2.0
+  },
+  {
+    "text": "engineering",
+    "start": 2.0,
+    "end": 2.54
+  },
+  {
+    "text": "tasks",
+    "start": 2.54,
+    "end": 3.06
+  },
+  {
+    "text": "into",
+    "start": 3.06,
+    "end": 3.38
+  },
+  {
+    "text": "a",
+    "start": 3.38,
+    "end": 3.62
+  },
+  {
+    "text": "seamless,",
+    "start": 3.62,
+    "end": 3.94
+  },
+  {
+    "text": "automated",
+    "start": 4.22,
+    "end": 4.7
+  },
+  {
+    "text": "workflow.",
+    "start": 4.7,
+    "end": 5.22
+  },
+  {
+    "text": "Modern",
+    "start": 5.66,
+    "end": 5.98
+  },
+  {
+    "text": "software",
+    "start": 5.98,
+    "end": 6.4
+  },
+  {
+    "text": "development",
+    "start": 6.4,
+    "end": 6.88
+  },
+  {
+    "text": "demands",
+    "start": 6.88,
+    "end": 7.22
+  },
+  {
+    "text": "speed",
+    "start": 7.22,
+    "end": 7.82
+  },
+  {
+    "text": "without",
+    "start": 7.82,
+    "end": 8.22
+  },
+  {
+    "text": "sacrificing",
+    "start": 8.22,
+    "end": 8.94
+  },
+  {
+    "text": "code",
+    "start": 8.94,
+    "end": 9.34
+  },
+  {
+    "text": "quality,",
+    "start": 9.34,
+    "end": 9.74
+  },
+  {
+    "text": "and",
+    "start": 9.98,
+    "end": 10.24
+  },
+  {
+    "text": "a",
+    "start": 10.24,
+    "end": 10.36
+  },
+  {
+    "text": "well-trained",
+    "start": 10.36,
+    "end": 10.78
+  },
+  {
+    "text": "model",
+    "start": 10.78,
+    "end": 11.16
+  },
+  {
+    "text": "bridges",
+    "start": 11.16,
+    "end": 11.56
+  },
+  {
+    "text": "that",
+    "start": 11.56,
+    "end": 11.82
+  },
+  {
+    "text": "gap.",
+    "start": 11.82,
+    "end": 12.06
+  },
+  {
+    "text": "By",
+    "start": 12.58,
+    "end": 12.72
+  },
+  {
+    "text": "refining",
+    "start": 12.72,
+    "end": 13.16
+  },
+  {
+    "text": "how",
+    "start": 13.16,
+    "end": 13.38
+  },
+  {
+    "text": "Codex",
+    "start": 13.38,
+    "end": 13.8
+  },
+  {
+    "text": "understands",
+    "start": 13.8,
+    "end": 14.26
+  },
+  {
+    "text": "my",
+    "start": 14.26,
+    "end": 14.52
+  },
+  {
+    "text": "code",
+    "start": 14.52,
+    "end": 14.78
+  },
+  {
+    "text": "base,",
+    "start": 14.78,
+    "end": 15.04
+  },
+  {
+    "text": "architecture,",
+    "start": 15.42,
+    "end": 15.74
+  },
+  {
+    "text": "and",
+    "start": 16.16,
+    "end": 16.32
+  },
+  {
+    "text": "preferred",
+    "start": 16.32,
+    "end": 16.62
+  },
+  {
+    "text": "patterns,",
+    "start": 16.62,
+    "end": 17.14
+  },
+  {
+    "text": "I",
+    "start": 17.5,
+    "end": 17.64
+  },
+  {
+    "text": "eliminate",
+    "start": 17.64,
+    "end": 17.96
+  },
+  {
+    "text": "hours",
+    "start": 17.96,
+    "end": 18.56
+  },
+  {
+    "text": "of",
+    "start": 18.56,
+    "end": 18.82
+  },
+  {
+    "text": "boilerplate",
+    "start": 18.82,
+    "end": 19.28
+  },
+  {
+    "text": "work",
+    "start": 19.28,
+    "end": 19.56
+  },
+  {
+    "text": "and",
+    "start": 19.56,
+    "end": 19.8
+  },
+  {
+    "text": "tedious",
+    "start": 19.8,
+    "end": 20.2
+  },
+  {
+    "text": "debugging.",
+    "start": 20.2,
+    "end": 20.62
+  },
+  {
+    "text": "Instead",
+    "start": 21.16,
+    "end": 21.46
+  },
+  {
+    "text": "of",
+    "start": 21.46,
+    "end": 21.66
+  },
+  {
+    "text": "writing",
+    "start": 21.66,
+    "end": 21.86
+  },
+  {
+    "text": "routine",
+    "start": 21.86,
+    "end": 22.24
+  },
+  {
+    "text": "functions",
+    "start": 22.24,
+    "end": 22.66
+  },
+  {
+    "text": "from",
+    "start": 22.66,
+    "end": 22.94
+  },
+  {
+    "text": "scratch,",
+    "start": 22.94,
+    "end": 23.26
+  },
+  {
+    "text": "I",
+    "start": 23.68,
+    "end": 23.84
+  },
+  {
+    "text": "can",
+    "start": 23.84,
+    "end": 23.98
+  },
+  {
+    "text": "focus",
+    "start": 23.98,
+    "end": 24.2
+  },
+  {
+    "text": "on",
+    "start": 24.2,
+    "end": 24.42
+  },
+  {
+    "text": "system",
+    "start": 24.42,
+    "end": 24.78
+  },
+  {
+    "text": "design,",
+    "start": 24.78,
+    "end": 25.2
+  },
+  {
+    "text": "creative",
+    "start": 25.52,
+    "end": 25.78
+  },
+  {
+    "text": "problem-solving,",
+    "start": 25.78,
+    "end": 26.56
+  },
+  {
+    "text": "and",
+    "start": 26.8,
+    "end": 26.96
+  },
+  {
+    "text": "high-level",
+    "start": 26.96,
+    "end": 27.48
+  },
+  {
+    "text": "strategy.",
+    "start": 27.48,
+    "end": 27.96
+  },
+  {
+    "text": "Ultimately,",
+    "start": 27.96,
+    "end": 28.84
+  },
+  {
+    "text": "training",
+    "start": 29.22,
+    "end": 29.6
+  },
+  {
+    "text": "Codex",
+    "start": 29.6,
+    "end": 30.14
+  },
+  {
+    "text": "is",
+    "start": 30.14,
+    "end": 30.34
+  },
+  {
+    "text": "an",
+    "start": 30.34,
+    "end": 30.44
+  },
+  {
+    "text": "investment",
+    "start": 30.44,
+    "end": 30.92
+  },
+  {
+    "text": "in",
+    "start": 30.92,
+    "end": 31.16
+  },
+  {
+    "text": "leverage.",
+    "start": 31.16,
+    "end": 31.58
+  },
+  {
+    "text": "It",
+    "start": 32.12,
+    "end": 32.24
+  },
+  {
+    "text": "boosts",
+    "start": 32.24,
+    "end": 32.68
+  },
+  {
+    "text": "my",
+    "start": 32.68,
+    "end": 32.76
+  },
+  {
+    "text": "output",
+    "start": 32.76,
+    "end": 33.14
+  },
+  {
+    "text": "and",
+    "start": 33.14,
+    "end": 33.6
+  },
+  {
+    "text": "helps",
+    "start": 33.6,
+    "end": 33.86
+  },
+  {
+    "text": "me",
+    "start": 33.86,
+    "end": 34.1
+  },
+  {
+    "text": "ship",
+    "start": 34.1,
+    "end": 34.28
+  },
+  {
+    "text": "stronger",
+    "start": 34.28,
+    "end": 34.72
+  },
+  {
+    "text": "code.",
+    "start": 34.72,
+    "end": 35.1
+  }
+]

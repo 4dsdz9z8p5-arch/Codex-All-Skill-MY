@@ -1,0 +1,515 @@
+[
+  {
+    "text": " I am training Codex to turn repetitive engineering tasks into a seamless, automated workflow.",
+    "start": 0.0,
+    "end": 5.22,
+    "words": [
+      {
+        "word": " I",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": " am",
+        "start": 0.22,
+        "end": 0.32
+      },
+      {
+        "word": " training",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "word": " Codex",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "word": " to",
+        "start": 1.2,
+        "end": 1.34
+      },
+      {
+        "word": " turn",
+        "start": 1.34,
+        "end": 1.54
+      },
+      {
+        "word": " repetitive",
+        "start": 1.54,
+        "end": 2.0
+      },
+      {
+        "word": " engineering",
+        "start": 2.0,
+        "end": 2.54
+      },
+      {
+        "word": " tasks",
+        "start": 2.54,
+        "end": 3.06
+      },
+      {
+        "word": " into",
+        "start": 3.06,
+        "end": 3.38
+      },
+      {
+        "word": " a",
+        "start": 3.38,
+        "end": 3.62
+      },
+      {
+        "word": " seamless,",
+        "start": 3.62,
+        "end": 3.94
+      },
+      {
+        "word": " automated",
+        "start": 4.22,
+        "end": 4.7
+      },
+      {
+        "word": " workflow.",
+        "start": 4.7,
+        "end": 5.22
+      }
+    ]
+  },
+  {
+    "text": " Modern software development demands speed without sacrificing code quality, and a well-trained",
+    "start": 5.66,
+    "end": 10.78,
+    "words": [
+      {
+        "word": " Modern",
+        "start": 5.66,
+        "end": 5.98
+      },
+      {
+        "word": " software",
+        "start": 5.98,
+        "end": 6.4
+      },
+      {
+        "word": " development",
+        "start": 6.4,
+        "end": 6.88
+      },
+      {
+        "word": " demands",
+        "start": 6.88,
+        "end": 7.22
+      },
+      {
+        "word": " speed",
+        "start": 7.22,
+        "end": 7.82
+      },
+      {
+        "word": " without",
+        "start": 7.82,
+        "end": 8.22
+      },
+      {
+        "word": " sacrificing",
+        "start": 8.22,
+        "end": 8.94
+      },
+      {
+        "word": " code",
+        "start": 8.94,
+        "end": 9.34
+      },
+      {
+        "word": " quality,",
+        "start": 9.34,
+        "end": 9.74
+      },
+      {
+        "word": " and",
+        "start": 9.98,
+        "end": 10.24
+      },
+      {
+        "word": " a",
+        "start": 10.24,
+        "end": 10.36
+      },
+      {
+        "word": " well",
+        "start": 10.36,
+        "end": 10.52
+      },
+      {
+        "word": "-trained",
+        "start": 10.52,
+        "end": 10.78
+      }
+    ]
+  },
+  {
+    "text": " model bridges that gap.",
+    "start": 10.78,
+    "end": 12.06,
+    "words": [
+      {
+        "word": " model",
+        "start": 10.78,
+        "end": 11.16
+      },
+      {
+        "word": " bridges",
+        "start": 11.16,
+        "end": 11.56
+      },
+      {
+        "word": " that",
+        "start": 11.56,
+        "end": 11.82
+      },
+      {
+        "word": " gap.",
+        "start": 11.82,
+        "end": 12.06
+      }
+    ]
+  },
+  {
+    "text": " By refining how Codex understands my code base, architecture, and preferred patterns,",
+    "start": 12.58,
+    "end": 17.14,
+    "words": [
+      {
+        "word": " By",
+        "start": 12.58,
+        "end": 12.72
+      },
+      {
+        "word": " refining",
+        "start": 12.72,
+        "end": 13.16
+      },
+      {
+        "word": " how",
+        "start": 13.16,
+        "end": 13.38
+      },
+      {
+        "word": " Codex",
+        "start": 13.38,
+        "end": 13.8
+      },
+      {
+        "word": " understands",
+        "start": 13.8,
+        "end": 14.26
+      },
+      {
+        "word": " my",
+        "start": 14.26,
+        "end": 14.52
+      },
+      {
+        "word": " code",
+        "start": 14.52,
+        "end": 14.78
+      },
+      {
+        "word": " base,",
+        "start": 14.78,
+        "end": 15.04
+      },
+      {
+        "word": " architecture,",
+        "start": 15.42,
+        "end": 15.74
+      },
+      {
+        "word": " and",
+        "start": 16.16,
+        "end": 16.32
+      },
+      {
+        "word": " preferred",
+        "start": 16.32,
+        "end": 16.62
+      },
+      {
+        "word": " patterns,",
+        "start": 16.62,
+        "end": 17.14
+      }
+    ]
+  },
+  {
+    "text": " I eliminate hours of boilerplate work and tedious debugging.",
+    "start": 17.5,
+    "end": 20.62,
+    "words": [
+      {
+        "word": " I",
+        "start": 17.5,
+        "end": 17.64
+      },
+      {
+        "word": " eliminate",
+        "start": 17.64,
+        "end": 17.96
+      },
+      {
+        "word": " hours",
+        "start": 17.96,
+        "end": 18.56
+      },
+      {
+        "word": " of",
+        "start": 18.56,
+        "end": 18.82
+      },
+      {
+        "word": " boilerplate",
+        "start": 18.82,
+        "end": 19.28
+      },
+      {
+        "word": " work",
+        "start": 19.28,
+        "end": 19.56
+      },
+      {
+        "word": " and",
+        "start": 19.56,
+        "end": 19.8
+      },
+      {
+        "word": " tedious",
+        "start": 19.8,
+        "end": 20.2
+      },
+      {
+        "word": " debugging.",
+        "start": 20.2,
+        "end": 20.62
+      }
+    ]
+  },
+  {
+    "text": " Instead of writing routine functions from scratch, I can focus on system design, creative",
+    "start": 21.16,
+    "end": 25.78,
+    "words": [
+      {
+        "word": " Instead",
+        "start": 21.16,
+        "end": 21.46
+      },
+      {
+        "word": " of",
+        "start": 21.46,
+        "end": 21.66
+      },
+      {
+        "word": " writing",
+        "start": 21.66,
+        "end": 21.86
+      },
+      {
+        "word": " routine",
+        "start": 21.86,
+        "end": 22.24
+      },
+      {
+        "word": " functions",
+        "start": 22.24,
+        "end": 22.66
+      },
+      {
+        "word": " from",
+        "start": 22.66,
+        "end": 22.94
+      },
+      {
+        "word": " scratch,",
+        "start": 22.94,
+        "end": 23.26
+      },
+      {
+        "word": " I",
+        "start": 23.68,
+        "end": 23.84
+      },
+      {
+        "word": " can",
+        "start": 23.84,
+        "end": 23.98
+      },
+      {
+        "word": " focus",
+        "start": 23.98,
+        "end": 24.2
+      },
+      {
+        "word": " on",
+        "start": 24.2,
+        "end": 24.42
+      },
+      {
+        "word": " system",
+        "start": 24.42,
+        "end": 24.78
+      },
+      {
+        "word": " design,",
+        "start": 24.78,
+        "end": 25.2
+      },
+      {
+        "word": " creative",
+        "start": 25.52,
+        "end": 25.78
+      }
+    ]
+  },
+  {
+    "text": " problem-solving, and high-level strategy.",
+    "start": 25.78,
+    "end": 27.96,
+    "words": [
+      {
+        "word": " problem",
+        "start": 25.78,
+        "end": 26.14
+      },
+      {
+        "word": "-solving,",
+        "start": 26.14,
+        "end": 26.56
+      },
+      {
+        "word": " and",
+        "start": 26.8,
+        "end": 26.96
+      },
+      {
+        "word": " high",
+        "start": 26.96,
+        "end": 27.26
+      },
+      {
+        "word": "-level",
+        "start": 27.26,
+        "end": 27.48
+      },
+      {
+        "word": " strategy.",
+        "start": 27.48,
+        "end": 27.96
+      }
+    ]
+  },
+  {
+    "text": " Ultimately, training Codex is an investment in leverage.",
+    "start": 27.96,
+    "end": 31.58,
+    "words": [
+      {
+        "word": " Ultimately,",
+        "start": 27.96,
+        "end": 28.84
+      },
+      {
+        "word": " training",
+        "start": 29.22,
+        "end": 29.6
+      },
+      {
+        "word": " Codex",
+        "start": 29.6,
+        "end": 30.14
+      },
+      {
+        "word": " is",
+        "start": 30.14,
+        "end": 30.34
+      },
+      {
+        "word": " an",
+        "start": 30.34,
+        "end": 30.44
+      },
+      {
+        "word": " investment",
+        "start": 30.44,
+        "end": 30.92
+      },
+      {
+        "word": " in",
+        "start": 30.92,
+        "end": 31.16
+      },
+      {
+        "word": " leverage.",
+        "start": 31.16,
+        "end": 31.58
+      }
+    ]
+  },
+  {
+    "text": " It boosts my output and helps me ship stronger code.",
+    "start": 32.12,
+    "end": 35.1,
+    "words": [
+      {
+        "word": " It",
+        "start": 32.12,
+        "end": 32.24
+      },
+      {
+        "word": " boosts",
+        "start": 32.24,
+        "end": 32.68
+      },
+      {
+        "word": " my",
+        "start": 32.68,
+        "end": 32.76
+      },
+      {
+        "word": " output",
+        "start": 32.76,
+        "end": 33.14
+      },
+      {
+        "word": " and",
+        "start": 33.14,
+        "end": 33.6
+      },
+      {
+        "word": " helps",
+        "start": 33.6,
+        "end": 33.86
+      },
+      {
+        "word": " me",
+        "start": 33.86,
+        "end": 34.1
+      },
+      {
+        "word": " ship",
+        "start": 34.1,
+        "end": 34.28
+      },
+      {
+        "word": " stronger",
+        "start": 34.28,
+        "end": 34.72
+      },
+      {
+        "word": " code.",
+        "start": 34.72,
+        "end": 35.1
+      }
+    ]
+  }
+]

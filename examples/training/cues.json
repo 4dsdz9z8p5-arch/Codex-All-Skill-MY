@@ -1,0 +1,170 @@
+[
+  {
+    "sound": "keyboard-typing-quick-short",
+    "onset": 0.18,
+    "sync_at": 0,
+    "cue": 0.18,
+    "gain": 0.3981
+  },
+  {
+    "sound": "move-spin",
+    "onset": 1.653,
+    "sync_at": 0.007,
+    "cue": 1.6600000000000001,
+    "gain": 0.3981
+  },
+  {
+    "sound": "whoosh-fast-soft",
+    "onset": 3.521,
+    "sync_at": 0.099,
+    "cue": 3.62,
+    "gain": 0.3981
+  },
+  {
+    "sound": "pop-small-in",
+    "onset": 4.21,
+    "sync_at": 0.01,
+    "cue": 4.22,
+    "gain": 0.3981
+  },
+  {
+    "sound": "digital-blip-subtle",
+    "onset": 5.769,
+    "sync_at": 0.011,
+    "cue": 5.78,
+    "gain": 0.3981
+  },
+  {
+    "sound": "swish-soft",
+    "onset": 7.255,
+    "sync_at": 0.085,
+    "cue": 7.34,
+    "gain": 0.3981
+  },
+  {
+    "sound": "click-button-soft",
+    "onset": 9.051,
+    "sync_at": 0.009,
+    "cue": 9.059999999999999,
+    "gain": 0.3981
+  },
+  {
+    "sound": "notification-success-soft",
+    "onset": 10.1,
+    "sync_at": 0,
+    "cue": 10.1,
+    "gain": 0.3981
+  },
+  {
+    "sound": "foley-card-slide",
+    "onset": 11.28,
+    "sync_at": 0,
+    "cue": 11.28,
+    "gain": 0.3981
+  },
+  {
+    "sound": "keyboard-return-soft",
+    "onset": 12.691,
+    "sync_at": 0.009,
+    "cue": 12.7,
+    "gain": 0.3981
+  },
+  {
+    "sound": "props-page-turn",
+    "onset": 14.52,
+    "sync_at": 0,
+    "cue": 14.52,
+    "gain": 0.3981
+  },
+  {
+    "sound": "appear-materialise",
+    "onset": 15.394,
+    "sync_at": 0.026,
+    "cue": 15.42,
+    "gain": 0.3981
+  },
+  {
+    "sound": "foley-paper-slide",
+    "onset": 16.314,
+    "sync_at": 0.006,
+    "cue": 16.32,
+    "gain": 0.3981
+  },
+  {
+    "sound": "time-clock",
+    "onset": 17.62,
+    "sync_at": 0,
+    "cue": 17.62,
+    "gain": 0.3981
+  },
+  {
+    "sound": "props-book-close",
+    "onset": 18.768,
+    "sync_at": 0.052,
+    "cue": 18.82,
+    "gain": 0.3981
+  },
+  {
+    "sound": "mechanical-latch-light",
+    "onset": 20.148,
+    "sync_at": 0.052,
+    "cue": 20.2,
+    "gain": 0.3981
+  },
+  {
+    "sound": "keyboard-letter-soft",
+    "onset": 21.271,
+    "sync_at": 0.009,
+    "cue": 21.28,
+    "gain": 0.3981
+  },
+  {
+    "sound": "data-chart-reveal",
+    "onset": 24.413,
+    "sync_at": 0.007,
+    "cue": 24.42,
+    "gain": 0.3981
+  },
+  {
+    "sound": "shimmer-short-soft",
+    "onset": 25.508,
+    "sync_at": 0.012,
+    "cue": 25.52,
+    "gain": 0.3981
+  },
+  {
+    "sound": "zip-in-soft",
+    "onset": 26.666,
+    "sync_at": 0.294,
+    "cue": 26.96,
+    "gain": 0.3981
+  },
+  {
+    "sound": "move-spring",
+    "onset": 28.08,
+    "sync_at": 0,
+    "cue": 28.080000000000002,
+    "gain": 0.3981
+  },
+  {
+    "sound": "digital-power-up",
+    "onset": 29.34,
+    "sync_at": 0,
+    "cue": 29.34,
+    "gain": 0.3548
+  },
+  {
+    "sound": "data-number-land",
+    "onset": 32.229,
+    "sync_at": 0.011,
+    "cue": 32.239999999999995,
+    "gain": 0.3981
+  },
+  {
+    "sound": "sting-minimal-short",
+    "onset": 34.12,
+    "sync_at": 0.1,
+    "cue": 34.22,
+    "gain": 0.2818
+  }
+]

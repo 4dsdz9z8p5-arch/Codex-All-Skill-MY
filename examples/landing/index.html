@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex Artifacts — навык для Codex</title>
+<meta name="description" content="Создавайте HTML-демо, SVG-схемы и Markdown-документы из чата Codex. Попробуйте интерактивный пример.">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<header class="wrap top">
+  <a class="wordmark" href="#main"><span class="mark" aria-hidden="true"></span> Codex Artifacts</a>
+  <nav aria-label="Основное меню"><a href="#demo">Демо</a><a href="#start">Подключение</a></nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="intro">
+      <p class="label">НАВЫК ДЛЯ CODEX</p>
+      <h1>Codex<br>Artifacts<span>.</span></h1>
+      <p class="lede">Создавайте интерактивные демо, схемы и документы из чата. Уточняйте задачу, и Codex обновит тот же файл.</p>
+      <a class="button primary" href="#demo">Попробовать демо</a>
+    </div>
+    <div class="workbench" id="demo">
+      <section class="demo" aria-label="Интерактивное демо навыка" data-version="1">
+        <header class="filebar"><span class="file-icon" aria-hidden="true"></span><span>timer.html</span><span class="version" id="version">Версия 1</span></header>
+        <div class="timer">
+          <span class="timer-label">ТАЙМЕР ФОКУСА</span>
+          <div class="time" id="time" role="timer" aria-label="Оставшееся время">25:00</div>
+          <div class="controls">
+            <button type="button" class="button primary" id="toggle">Запустить</button>
+            <button type="button" class="button quiet" id="reset">Сбросить</button>
+          </div>
+        </div>
+        <div class="promptbar">
+          <span class="prompt-icon" aria-hidden="true">⌘</span>
+          <button type="button" id="revise" aria-pressed="false">Сделать таймер на 5 минут</button>
+        </div>
+      </section>
+      <p class="caption">Интерактивный пример. Нажмите на правку и посмотрите, как изменится таймер.</p>
+    </div>
+  </div>
+</section>
+<section class="wrap formats" aria-labelledby="formats-title">
+  <p class="label">ФОРМАТЫ</p>
+  <h2 id="formats-title">Что можно создать</h2>
+  <dl>
+    <div><dt>HTML</dt><dd>Калькуляторы, прототипы интерфейсов и интерактивные графики.</dd></div>
+    <div><dt>SVG</dt><dd>Схемы и диаграммы, которые сохраняют чёткость при увеличении.</dd></div>
+    <div><dt>Markdown</dt><dd>Документы, отчёты и инструкции, которые удобно править в проекте.</dd></div>
+  </dl>
+</section>
+<section class="start" id="start" aria-labelledby="start-title">
+  <div class="wrap start-grid">
+    <div>
+      <p class="label">ПОДКЛЮЧЕНИЕ</p>
+      <h2 id="start-title">Первый артефакт</h2>
+      <p>Если навык уже в проекте, вставьте этот запрос в Codex. В новом проекте поместите файл навыка по пути <code>.agents/skills/codex-artifacts/SKILL.md</code>, а памятку — в папку <code>references/</code> рядом с ним.</p>
+      <div class="downloads"><a href="SKILL.md" download>Скачать навык</a><a href="references/creative-studio.md" download>Скачать памятку</a></div>
+    </div>
+    <div class="example">
+      <p id="example-prompt">$codex-artifacts Сделай интерактивный таймер на 25 минут с паузой и сбросом.</p>
+      <button class="button primary" type="button" id="copy">Скопировать запрос</button>
+      <span id="copy-status" role="status"></span>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="wrap foot"><span class="wordmark"><span class="mark" aria-hidden="true"></span> Codex Artifacts</span><a href="#main">Наверх</a></footer>
+</body>
+</html>

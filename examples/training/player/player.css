@@ -1,0 +1,12 @@
+html,body{width:100%;height:auto;min-height:100vh;overflow:auto;background:#edf2fa}
+body{display:grid;justify-items:center;gap:12px;padding:12px}
+.player-bar{width:min(100%,620px);display:grid;gap:6px;min-height:76px;color:#293449}
+.player-bar audio{display:block;width:100%}
+.player-bar output{font:600 14px/1.25 system-ui,sans-serif;min-height:18px}
+#caption,.wipe{pointer-events:none}
+.player-stage{width:100%;height:calc(var(--player-scale, 1) * 1400px);position:relative;overflow:hidden}
+main[data-composition-id]{position:absolute;top:0;left:50%;transform-origin:top center;transform:translateX(-50%) scale(var(--player-scale, 1))}
+.clip[hidden]{display:none}
+[data-interact-at]{cursor:pointer}
+[data-interact-at]:focus-visible{outline:4px solid #244eae;outline-offset:3px}
+[data-reveal-at][aria-hidden="true"]{pointer-events:none}
