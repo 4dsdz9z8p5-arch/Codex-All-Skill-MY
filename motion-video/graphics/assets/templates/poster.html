@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<!-- Постер / обложка / пост 4:5 (1080×1350), собранный кодом. Снимок: node snap.mjs poster.html poster.png --w 1080 --h 1350
+     Тема примера: «Сколько вы теряете на забытых подписках».
+     Слои: фон-меш → узор (absolute, декор) → контент в ПОТОКЕ (flex-колонка): текст сам раздвигает блоки и не налезает. -->
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { width:1080px; height:1350px; overflow:hidden; font-family:'Inter Display','Inter',sans-serif; }
+  .layer { position:absolute; inset:0; }
+  main { position:absolute; inset:0; padding:70px 80px 60px; display:flex; flex-direction:column; gap:34px; color:#fff; }
+  h1 { font-weight:800; font-size:100px; line-height:.95; letter-spacing:-.045em; }
+  h1 em { font-style:normal; color:#FFD84D; }
+  .sub { margin-top:-12px; color:rgba(255,255,255,.78); font:500 36px 'Inter'; }
+  .row { display:flex; align-items:center; justify-content:space-between; margin-top:10px; }
+  .ringbox { position:relative; }
+  #sticker { position:absolute; right:-10px; top:-40px; }
+  .stack { display:flex; flex-direction:column; gap:18px; margin-top:auto; }
+  .stack > :nth-child(2) { opacity:.85; margin-left:60px; }
+  .handle { position:absolute; right:80px; bottom:28px; font:600 24px 'JetBrains Mono'; color:rgba(255,255,255,.6); }
+</style></head>
+<body>
+<div class="layer" id="bg"></div>
+<div class="layer" id="pat"></div>
+<main>
+  <div id="tag"></div>
+  <h1>Подписки съедают <em>12&nbsp;000&nbsp;₽</em> в год</h1>
+  <p class="sub">и о половине из них вы не помните</p>
+  <div class="row"><div id="stat"></div><div class="ringbox"><div id="ring"></div><div id="sticker"></div></div></div>
+  <div class="stack"><div id="toast"></div><div id="toast2"></div></div>
+</main>
+<div class="handle">@handle</div>
+<script src="art.js"></script>
+<script>
+  const P = ART.palette('hotOrange');
+  bg.innerHTML   = ART.mesh({ w:1080, h:1350, colors:['#3A1408', P.accent, '#FF3D8B', '#FFB020'], bg:'#1A0A04', seed:7 });
+  pat.innerHTML  = ART.pattern({ w:1080, h:1350, type:'dots', color:'#fff', gap:36, opacity:.07 });
+  tag.innerHTML  = ART.pill({ text:'финансы', icon:'coin', bg:'rgba(255,255,255,.14)', color:'#fff' });
+  stat.innerHTML = ART.statCard({ label:'Списано за 12 месяцев', value:'12 480 ₽', delta:'+38%', spark:[2,3,3,5,4,6,7,9], w:540, accent:P.accent, theme:'dark' });
+  ring.innerHTML = ART.progressRing({ pct:47, size:300, color:'#FFD84D', track:'rgba(255,255,255,.15)', stroke:26, labelColor:'#fff' });
+  sticker.innerHTML = ART.sticker({ text:'не нужны', rot:8, bg:'#FFD84D' });
+  toast.innerHTML  = ART.toast({ icon:'bell', title:'Списание 599 ₽', text:'Подписка, которой вы не пользуетесь', theme:'dark', accent:P.accent, w:860 });
+  toast2.innerHTML = ART.toast({ icon:'coin', title:'Списание 299 ₽', text:'Ещё одна забытая подписка', theme:'dark', accent:'#FF3D8B', w:800 });
+</script>
+</body></html>

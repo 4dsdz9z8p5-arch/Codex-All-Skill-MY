@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<style>
+  :root { --ink:#0E0E12; --paper:#F3F3F5; --accent:#7B5CFF; --mono:'JetBrains Mono',monospace; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { width:var(--W,1080px); height:var(--H,1920px); overflow:hidden; background:#000; font-family:'Inter Display','Inter',sans-serif; -webkit-font-smoothing:antialiased; }
+  .scene { position:absolute; inset:0; overflow:hidden; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  .layer { position:absolute; inset:0; pointer-events:none; }
+  .grain { position:absolute; inset:-50%; opacity:.06; mix-blend-mode:overlay; background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>"); }
+  .handle { position:absolute; top:150px; left:70px; font:600 26px var(--mono); letter-spacing:.02em; opacity:.55; }
+  /* A — тёмный интро */
+  #A { background:radial-gradient(60% 35% at 50% 52%, #2a1f55 0%, #121018 55%, #0b0a0f 100%); color:#fff; }
+  #A h1 { font-weight:800; font-size:150px; line-height:.95; letter-spacing:-.045em; text-align:center; }
+  #A h1 .dot { color:var(--accent); }
+  #A .sub { margin-top:46px; font:500 34px 'Inter'; color:#9a97a8; }
+  .pill { position:absolute; top:220px; padding:14px 28px; border-radius:99px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14); font:600 28px var(--mono); color:#cfcbe0; }
+  /* B — светлый счётчик */
+  #B { background:var(--paper); color:var(--ink); }
+  #B .num { font-weight:800; font-size:128px; letter-spacing:-.04em; font-variant-numeric:tabular-nums; }
+  #B .lbl { margin-top:20px; font-weight:700; font-size:72px; letter-spacing:-.03em; }
+  #B .lbl em { font-style:normal; color:var(--accent); }  /* градиентный текст ломается при разбиении на буквы — даём цвет */
+  .tiles { display:flex; gap:26px; margin-top:90px; }
+  .tile { width:128px; height:128px; border-radius:34px; display:grid; place-items:center; font:800 54px 'Inter'; color:#fff; box-shadow:0 18px 40px -12px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.35); }
+  #stripes { z-index:20; }
+  /* C — стеклянная карточка на градиенте */
+  #C { background:#7b2cff; }
+  .blob { position:absolute; border-radius:50%; filter:blur(110px); }
+  .card { width:880px; padding:46px 50px; border-radius:48px; background:rgba(20,18,28,.72); backdrop-filter:blur(30px); border:1px solid rgba(255,255,255,.14); color:#fff; box-shadow:0 40px 80px -20px rgba(20,0,60,.6); }
+  .card .row { display:flex; justify-content:space-between; font:500 34px 'Inter'; color:#8d8a9c; }
+  .card .row b { color:#fff; font-weight:700; }
+  .track { position:relative; height:26px; margin-top:44px; border-radius:99px; background:rgba(255,255,255,.08); }
+  .fill { position:absolute; left:0; top:0; bottom:0; border-radius:99px; background:linear-gradient(90deg,#3a2a12,#e0902a); }
+  .knob { position:absolute; top:50%; width:64px; height:64px; margin:-32px 0 0 -32px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#ffd9a0,#d07a20 70%); box-shadow:0 6px 18px rgba(0,0,0,.5); }
+  .caption { margin-top:70px; font:700 60px 'Inter Display'; color:#fff; }
+  .caption span.tag { background:#fff; color:#111; padding:2px 18px; border-radius:14px; }
+  .cursor { position:absolute; left:0; top:0; width:56px; height:56px; z-index:30; }
+  /* D — граф узлов */
+  #D { background:#050507; color:#fff; }
+  .node { position:absolute; display:flex; align-items:center; gap:22px; padding:24px 34px; border-radius:30px; background:#16161c; border:1px solid #2a2a33; font:700 42px 'Inter'; box-shadow:0 0 0 1px rgba(255,255,255,.02), 0 20px 50px -10px rgba(0,0,0,.8); }
+  .node small { display:block; font:500 24px var(--mono); color:#7d7a8c; }
+  .ico { width:64px; height:64px; border-radius:18px; display:grid; place-items:center; font-size:36px; }
+  svg.links { position:absolute; inset:0; }
+  .ok { position:absolute; top:1430px; left:50%; transform:translateX(-50%); display:flex; gap:18px; align-items:center; font:600 40px 'Inter'; }
+  .tog { width:92px; height:52px; border-radius:99px; background:#2a2a33; position:relative; }
+  .tog i { position:absolute; top:6px; left:6px; width:40px; height:40px; border-radius:50%; background:#fff; }
+  /* финал */
+  #cta { z-index:40; color:#fff; }
+  #cta .btn { padding:30px 56px; border-radius:99px; background:linear-gradient(90deg,#ff3d77,#ff8a3d); font:800 64px 'Inter Display'; box-shadow:0 20px 60px -10px rgba(255,80,100,.7); }
+  #cta p { margin-top:40px; font:500 36px 'Inter'; color:#d8d6e0; text-align:center; line-height:1.35; }
+</style></head>
+<body>
+<div class="scene" id="A"><div class="grain"></div>
+  <div class="pill" id="pillA">● motion.kit</div>
+  <h1 id="h1"><span id="l1">Текст</span><br><span id="l2">оживает</span><span class="dot" id="dotA">.</span></h1>
+  <div class="sub" id="subA">кинетическая типографика</div>
+</div>
+
+<div class="scene" id="B"><div class="handle">@handle</div>
+  <div class="num" id="num">0</div>
+  <div class="lbl" id="lbl">токенов <em>бесплатно</em></div>
+  <div class="tiles">
+    <div class="tile" style="background:#111">✦</div><div class="tile" style="background:#2f6bff">G</div>
+    <div class="tile" style="background:#ff7a1a">K</div><div class="tile" style="background:#16c47f">Q</div><div class="tile" style="background:#e5246b">M</div>
+  </div>
+</div>
+
+<div class="scene" id="C">
+  <div class="blob" id="b1" style="width:900px;height:900px;left:-300px;top:200px;background:#ff5bd8"></div>
+  <div class="blob" id="b2" style="width:800px;height:800px;right:-260px;top:900px;background:#5b3bff"></div>
+  <div class="blob" id="b3" style="width:600px;height:600px;left:240px;top:-200px;background:#c38bff"></div>
+  <div class="handle" style="color:#fff">@handle</div>
+  <div class="card" id="card">
+    <div class="row"><span>Effort <b id="eff">Low</b></span><span>?</span></div>
+    <div class="row" style="margin-top:20px;font-size:26px"><span>Faster</span><span>Smarter</span></div>
+    <div class="track" id="track"><div class="fill" id="fill"></div><div class="knob" id="knob"></div></div>
+  </div>
+  <div class="caption" id="cap">жгут <span class="tag">токены</span> зря</div>
+  <svg class="cursor" id="cursor" viewBox="0 0 24 24"><path d="M3 2l17 9-7.5 1.8L9 20z" fill="#fff" stroke="#000" stroke-width="1.3" stroke-linejoin="round"/></svg>
+</div>
+
+<div class="scene" id="D">
+  <svg class="links" viewBox="0 0 1080 1920">
+    <path id="p1" d="M540 760 C 540 860, 300 860, 300 980" stroke="#5a5a6a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path id="p2" d="M540 760 C 540 860, 780 860, 780 980" stroke="#5a5a6a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path id="p3" d="M300 1110 C 300 1260, 540 1220, 540 1330" stroke="#5a5a6a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path id="p4" d="M780 1110 C 780 1260, 540 1220, 540 1330" stroke="#5a5a6a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle id="dot1" r="10" fill="#7B5CFF"/><circle id="dot2" r="10" fill="#2dd4bf"/>
+  </svg>
+  <div class="node" id="n0" style="left:340px;top:640px"><div class="ico" style="background:#d9663a">✳</div><div>Opus<small>план</small></div></div>
+  <div class="node" id="n1" style="left:120px;top:990px"><div class="ico" style="background:#6b5cff">◆</div><div>Sonnet<small>код</small></div></div>
+  <div class="node" id="n2" style="left:600px;top:990px"><div class="ico" style="background:#14b8a6">●</div><div>Haiku<small>поиск</small></div></div>
+  <div class="ok" id="ok"><div class="tog" id="tog"><i id="togi"></i></div>проверено</div>
+</div>
+
+<div class="scene" id="cta"><div class="btn" id="btn">Пиши «Агент»</div><p id="ctaP">пришлю шаблон<br>в директ</p></div>
+<div class="layer" id="stripes"></div>
+<div class="layer" id="flash" style="background:#fff;opacity:0;z-index:50"></div>
+
+<script src="art.js"></script>   <!-- картинки и вставки кодом (ART) -->
+<script src="motion.js"></script>
+<script src="fx.js"></script>
+<script>
+M.config({ width:1080, height:1920, fps:60, duration:11.5, bpm:118 });
+const { E } = M;
+
+/* ---- окна видимости сцен ---- */
+FX.window('#A', 0, 2.75); FX.window('#B', 2.75, 5.55); FX.window('#C', 5.0, 8.1); FX.window('#D', 7.7, 11.5); FX.window('#cta', 9.9, 11.5);
+
+/* ---- A: интро, кинетическая типографика ---- */
+M.to('#pillA', { y:[-30,0], o:[0,1], blur:[8,0] }, .1, .7);
+M.sfx('reverse', 0, .5);
+FX.textBlurIn('#l1', .25);
+FX.textBlurIn('#l2', .45, { sfx:null });
+M.to('#dotA', { scale:[0,1], o:[0,1] }, 1.0, .6, E.pop); M.sfx('pop', 1.0);
+M.to('#subA', { y:[20,0], o:[0,1] }, 1.15, .7);
+M.to('#h1', { scale:[1.06,1] }, .25, 2.4, E.outCubic);   // медленный «дыхательный» зум камеры
+
+/* ---- переход A→B: цветные полосы ---- */
+FX.stripes('#stripes', 2.35, ['#16c47f','#12b5ff','#ffa41b','#14d1b0','#ff6a13','#9be22d','#ff3d8b','#7b5cff','#2dd4bf']);
+
+/* ---- B: счётчик + иконки ---- */
+FX.counter('#num', 2.8, 1.5, 3603181223, 7000000000, { suffix:'+' });
+M.to('#num', { scale:[.85,1], blur:[12,0], o:[0,1] }, 2.8, .7, E.smooth);
+FX.replaceText('#lbl em', 'ежемесячно', 4.25);
+M.to('#lbl', { y:[40,0], o:[0,1] }, 3.0, .7);
+FX.popIn('.tile', 3.6, { stagger:.07 });
+M.sfx('ding', 4.3, .5);
+
+/* ---- переход B→C: blur-push ---- */
+FX.blurPush('#B', '#C', 5.1);
+
+/* ---- C: стеклянная карточка, курсор, ползунок ---- */
+M.to(['#b1','#b2','#b3'], { x:[0,120], y:[0,-80], scale:[1,1.2] }, 5.0, 3.2, E.inOutCubic, .2);
+FX.cardRise('#card', 5.55, { sfx:null });
+M.set('#cursor', { x:1100, y:1500 });
+const clickT = FX.cursorClick('#cursor', 230, 870, 5.95);
+FX.slider('#fill', '#knob', clickT + .1, 1.1, 8, 92, 780);
+M.to('#cursor', { x:[230, 870] }, clickT + .1, 1.1, E.inOutCubic);
+M.fn(0, 0, (p,t) => { document.getElementById('eff').textContent = t < clickT+.4 ? 'Low' : t < clickT+.75 ? 'Medium' : t < clickT+1.0 ? 'High' : 'Extra'; });
+[.4,.75,1.0].forEach(d => M.sfx('tick', clickT + d, .8));
+FX.wordPop('#cap', 6.6);
+M.to('#card', { y:-20 }, 6.6, .6);
+
+/* ---- переход C→D: zoom-through ---- */
+FX.zoomThrough('#C', '#D', 7.6);
+
+/* ---- D: граф узлов ---- */
+FX.popIn('#n0', 8.05);
+FX.drawPath(['#p1','#p2'], 8.3, .6, { dashed:true });
+FX.popIn(['#n1','#n2'], 8.65, { stagger:.1 });
+FX.travelDot('#dot1', '#p1', 8.5, .7); FX.travelDot('#dot2', '#p2', 8.55, .7);
+FX.drawPath(['#p3','#p4'], 9.0, .5, { dashed:true });
+M.to('#ok', { y:[30,0], o:[0,1] }, 9.25, .5);
+M.to('#togi', { x:[0,40] }, 9.55, .35, E.pop);
+M.fn(0, 0, (p,t) => { document.getElementById('tog').style.background = t > 9.6 ? '#2f6bff' : '#2a2a33'; });
+M.sfx('click', 9.55); M.sfx('ding', 9.62, .4);
+
+/* ---- финал: затемнение + CTA ---- */
+FX.dimTo('#D', '#cta', 10.0);
+M.to('#btn', { scale:[.7,1] }, 10.05, .8, E.pop);
+M.to('#ctaP', { y:[20,0], o:[0,1] }, 10.35, .6);
+M.sfx('shimmer', 10.1, .6);
+FX.flash('#flash', 7.98, { dur:.2 });
+</script>
+</body></html>

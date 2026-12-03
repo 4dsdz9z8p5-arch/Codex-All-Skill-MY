@@ -1,13 +1,18 @@
-# Codex-All-Skill-
+# Creative Studio по задачам
 
-## Навыки для моушена
+Рабочие материалы из архива «Для контекста кодекс» и библиотеки Codex All Skill.
 
-Codex обнаруживает [`$remotion-markup`](packages/skills/skills/remotion-markup/SKILL.md) через [`.agents/skills`](.agents/skills). Используйте его для моушена в Remotion, в том числе для анимации текста, движения отдельных букв и визуальных эффектов.
+| Задача | С чего начать | Что внутри |
+| --- | --- | --- |
+| Моушен, видео и графика | [Моушен и видео](motion-video/README.md) | Раскадровка, таймлайн, переходы, звук, рендер, Remotion, LottieFiles, 320 эффектов Wyzowl, обложки, SVG и экспорт изображений |
+| Только сайт | [Сайты](website/README.md) | Шаблон лендинга, адаптив, веб-анимация, скриншоты, доступность и SEO |
 
-В репозитории сохранены справочные файлы этого навыка из [Remotion 584bea1](https://github.com/remotion-dev/remotion/tree/584bea10a1fcc0689e614fc21b1504f5193ae5d1/packages/skills/skills/remotion-markup). Ссылки на внешние разделы ведут к той же версии на GitHub. См. [лицензию Remotion](packages/REMOTION-LICENSE.md).
+[Общие инструменты](shared/) содержат библиотеку иллюстраций `art.js`, диагностику окружения и исходное описание процесса. Каждая подборка ссылается на один и тот же `art.js`.
 
-[`$motion-design`](packages/motion-design/SKILL.md) от LottieFiles дополняет Remotion правилами тайминга, easing и хореографии. Исходники взяты из [LottieFiles/motion-design-skill, коммит `d77a9fc`](https://github.com/LottieFiles/motion-design-skill/tree/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design), на который ссылается [карточка Open Design](https://open-design.ai/ru/skills/motion-design/). См. [лицензию MIT](packages/motion-design/LICENSE).
+В разделе видео есть [четыре визуальных референса](motion-video/graphics/references/). [Wyzowl SFX Kit](assets/sfx-kit/README.md) содержит 320 WAV-эффектов и каталог с точками синхронизации. Звуки распространяются под [CC0 1.0](assets/sfx-kit/LICENSE).
 
-## Библиотека звуков
+## Запуск
 
-[Wyzowl SFX Kit](assets/sfx-kit/README.md) содержит 320 звуковых эффектов в WAV (48 кГц, 24 бита) под [CC0 1.0](assets/sfx-kit/LICENSE). Полный набор сохранён из [коммита `92780e7`](https://github.com/wyzowl/sfx-kit/tree/92780e7ab0cdfb557497a988089c47f46e8c7412). Для выбора и синхронизации используйте [каталог](assets/sfx-kit/catalogue.md), [инструкцию](assets/sfx-kit/GUIDE.md) и [метаданные](assets/sfx-kit/sounds.json).
+Для браузерных проверок из корня установите Node.js и выполните `npm install --no-save playwright`, затем `npx playwright install chromium`. Для рендера видео понадобятся FFmpeg, FFprobe, Python 3 и NumPy. Для Remotion используйте [официальную документацию](https://www.remotion.dev/docs/).
+
+Исторические команды в файлах `reference.md` используют исходную раскладку `$SK`. Для этого репозитория используйте команды из README нужной задачи.
