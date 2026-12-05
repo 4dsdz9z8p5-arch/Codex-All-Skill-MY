@@ -1,0 +1,1 @@
+../../motion-video/graphics/scripts/snap.mjs
